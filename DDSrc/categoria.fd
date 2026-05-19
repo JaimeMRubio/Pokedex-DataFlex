@@ -1,0 +1,4 @@
+#REPLACE FILE2 categoria
+#REPLACE categoria.File_Number |CI2
+#REPLACE categoria.id |FN2,1
+#REPLACE categoria.nombre |FS2,2

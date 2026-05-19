@@ -1,0 +1,4 @@
+#REPLACE FILE4 pokemon_ataque
+#REPLACE pokemon_ataque.File_Number |CI4
+#REPLACE pokemon_ataque.pokemon_id |FN4,1
+#REPLACE pokemon_ataque.ataque_id |FN4,2

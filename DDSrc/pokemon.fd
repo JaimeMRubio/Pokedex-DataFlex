@@ -1,0 +1,17 @@
+#REPLACE FILE3 pokemon
+#REPLACE pokemon.File_Number |CI3
+#REPLACE pokemon.id |FN3,1
+#REPLACE pokemon.nombre |FS3,2
+#REPLACE pokemon.clase |FS3,3
+#REPLACE pokemon.descripcion |FS3,4
+#REPLACE pokemon.peso_medio |FN3,5
+#REPLACE pokemon.altura_media |FN3,6
+#REPLACE pokemon.stat_salud |FN3,7
+#REPLACE pokemon.stat_ataque |FN3,8
+#REPLACE pokemon.stat_defensa |FN3,9
+#REPLACE pokemon.stat_ataque_especial |FN3,10
+#REPLACE pokemon.stat_defensa_especial |FN3,11
+#REPLACE pokemon.stat_velocidad |FN3,12
+#REPLACE pokemon.sprite_url |FS3,13
+#REPLACE pokemon.categoria_id |FN3,14
+#REPLACE pokemon.evoluciona_de_id |FN3,15

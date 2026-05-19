@@ -1,0 +1,9 @@
+#REPLACE FILE1 ataque
+#REPLACE ataque.File_Number |CI1
+#REPLACE ataque.id |FN1,1
+#REPLACE ataque.nombre |FS1,2
+#REPLACE ataque.descripcion |FS1,3
+#REPLACE ataque.categoria_dano |FS1,4
+#REPLACE ataque.potencia |FN1,5
+#REPLACE ataque.precision_ataque |FN1,6
+#REPLACE ataque.tipo_id |FN1,7

@@ -1,0 +1,4 @@
+#REPLACE FILE6 tipo
+#REPLACE tipo.File_Number |CI6
+#REPLACE tipo.id |FN6,1
+#REPLACE tipo.nombre |FS6,2

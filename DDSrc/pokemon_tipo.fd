@@ -1,0 +1,5 @@
+#REPLACE FILE5 pokemon_tipo
+#REPLACE pokemon_tipo.File_Number |CI5
+#REPLACE pokemon_tipo.pokemon_id |FN5,1
+#REPLACE pokemon_tipo.tipo_id |FN5,2
+#REPLACE pokemon_tipo.orden_tipo |FN5,3
